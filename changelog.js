@@ -5,6 +5,28 @@
 
 export const CHANGELOG = [
   {
+    version: '14.0.0',
+    date: '2026-12-14',
+    title: 'Deepam finds VerseVIEW’s songs for you',
+    tag: 'v14.0.0',
+    notes: [
+      'Songs → ⤓ VerseVIEW now searches the whole computer when VerseVIEW’s songs are not in their usual place: Documents, Desktop, Downloads, a backup copied from another computer, a songs export (.xml) – wherever they are. You don’t need to find the file yourself.',
+      'It shows how far it has got, can be stopped, and only takes real VerseVIEW song files (other programs’ files called songs.db are left alone).',
+      'On a Mac, if asked whether Deepam Suite may open your Documents, Desktop or Downloads folder, click Allow so it can look there.',
+    ],
+  },
+  {
+    version: '13.0.0',
+    date: '2026-12-14',
+    title: 'Songs from the newest VerseVIEW',
+    tag: 'v13.0.0',
+    notes: [
+      'Songs → ⤓ VerseVIEW now finds and reads the song library of newer VerseVIEW versions (song › songs.db) as well as older ones (song › default.db), on Mac and Windows, with the Malayalam title, the second-language lines, author, key and tags.',
+      'It looks through every VerseVIEW folder on the computer, including the app itself in Applications, so a freshly installed VerseVIEW is found too.',
+      'If it still can’t find the songs, the file window opens where VerseVIEW keeps its data and shows hidden folders, so the file is easy to pick.',
+    ],
+  },
+  {
     version: '12.0.0',
     date: '2026-12-14',
     title: 'Tools that other presentation programs have',
