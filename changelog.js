@@ -9,6 +9,31 @@
 
 export const CHANGELOG = [
   {
+    version: '22.0.0',
+    date: '2026-12-23',
+    title: 'Slide pack: 100 drawn church looks (50 still and 50 moving) for titles, lyrics and verses, with your own church name, font, size and colours',
+    tag: 'v22.0.0',
+    notes: [
+      'Design has a new Slide pack studio with 100 slide looks in eight families: Curtain, Emblem, Halo, Floral, Brush, Glow, Gothic and Sky. 50 are still and 50 move. Every look draws its own background picture in the app, so nothing downloads and every look works offline. The families take their inspiration from gold curtains and crosses, engraved nativity arches, grayscale ripples, burgundy botanical prints, blue and white brush strokes, warm bokeh rays, blackletter pages with angels, and sunset gradients.',
+      'Each look is a title slide and a background for songs and Bible verses. The title slide has a small line above (church name), a series title, a subtitle and a small line below (vision or year), placed around the drawing. The look can be changed in the studio: church name, series title, subtitle and small line, font (8 fonts), title size, text colour, and motion speed for moving looks. Preview tabs show the look with a title, song lyrics or a Bible verse.',
+      'Choose a look and press Add title slide to Slides to make a ready presentation, Use for lyrics & verses to put the look behind songs, Bible passages and slides on the projector, or Open in Designer to change anything else. Pack looks also appear in the look menu in Slides and in Show → Looks (Slide pack · Still and Slide pack · Moving). A title slide in Slides now has fields for the small line above and below and its own title size.',
+      'The drawings are SVG and CSS only: the background stays with its pack look when it is used behind songs, verses and slides, moving looks animate with CSS on the projector, preview and live outputs, and reduced-motion settings keep them still.',
+    ],
+  },
+  {
+    version: '21.1.0',
+    kind: 'minor',
+    date: '2026-12-23',
+    title: 'Website: plain-language privacy, terms, cookie, refund and accessibility policies, a cookie note, and keyboard-friendly pages',
+    tag: 'v21.1.0',
+    notes: [
+      'New legal page (site/legal.html) collects the privacy policy, terms and conditions, cookie policy, refund policy, accessibility notes and business and contact details in one place, linked from every footer. It states plainly that the website sets no cookies and runs no analytics, that the app keeps data on your computer, that Deepam Suite is free so there is nothing to refund, and that contact and grievance requests go through GitHub.',
+      'The download page shows a small cookie note on the first visit: no tracking cookies, no analytics, no embeds. Your browser only remembers that you closed the note; a button on the cookie page clears that choice.',
+      'Accessibility and clarity: a skip-to-content link, a visible focus ring, Enter and Space open screenshots and Escape closes them, the lightbox is announced as a dialog, the footer text colour is darker for better contrast, the version history buttons say whether they are open, and the footer names the maker, the contact channel, image credits and non-affiliation with linked services.',
+      'The website shows no reviews or ratings, and no forms, accounts or payment are added, so no extra personal data is collected.',
+    ],
+  },
+  {
     version: '21.0.0',
     date: '2026-12-21',
     title: 'New look from scratch: the calm Deepam theme, a compact layout, one icon family and quality-of-life features',
